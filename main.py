@@ -138,7 +138,7 @@ if __name__ == "__main__":
     print("===Multimodal Image Q&A System ===")
     add_image_to_db("apple.jpg")
     add_image_to_db("fr.jpg")
-    add_image_to_db("answer.png")
+    add_image_to_db("park.png")
 
     print(f"\nDB now contains: {collection.count()} entries")
 
